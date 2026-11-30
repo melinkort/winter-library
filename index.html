@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101b32"><link rel="preload" href="hombre-bold.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="romantica-antiqua.woff2" as="font" type="font/woff2" crossorigin>
+<title>Открой свой тёплый декабрь</title>
+<style>
+
+@font-face{font-family:'Hombre';src:url('hombre-bold.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Romantica';src:url('romantica-antiqua.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Rupster';src:url('rupster-script.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+:root{--night:#0c1528;--blue:#15243d;--blue2:#1c2e49;--gold:#caa66a;--gold2:#e8ca91;--paper:#ead9b6;--ink:#342719;--cream:#f5ead4;--muted:#b9b6ad;--line:rgba(215,183,125,.28)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--cream);font-family:system-ui,-apple-system,'Segoe UI',Arial,sans-serif;background:radial-gradient(ellipse at 50% 0%,#243653 0,#111d32 45%,#091222 100%);min-height:100vh}body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(1px 1px at 12% 17%,#fff 98%,transparent),radial-gradient(1px 1px at 77% 28%,#f4dba6 98%,transparent),radial-gradient(1px 1px at 39% 69%,#fff 98%,transparent),radial-gradient(1px 1px at 88% 83%,#fff 98%,transparent);background-size:230px 210px;z-index:-1}
+.topbar{position:sticky;top:0;z-index:20;background:rgba(8,17,32,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{max-width:1180px;margin:auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}.navleft,.navright{display:flex;align-items:center;gap:10px}.nav button{border:1px solid transparent;color:#e9ddc8;background:transparent;border-radius:999px;padding:9px 14px;font:500 13px Manrope;cursor:pointer;transition:.2s}.nav button:hover,.nav button.active{border-color:var(--line);background:rgba(202,166,106,.1);color:var(--gold2)}.nav .divider{height:20px;width:1px;background:var(--line)}.nav .iconbtn{border:1px solid var(--line);padding:9px 12px}.nav .count{color:var(--gold2);font-size:11px;margin-left:5px}.brandmark{font-family:'Hombre',serif;color:var(--gold2);font-size:18px;letter-spacing:.06em;margin-right:8px;white-space:nowrap}
+main{max-width:1180px;margin:auto;padding:30px 24px 80px}.hero{text-align:center;margin:12px auto 28px;max-width:850px}.eyebrow{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin:0 0 12px}.hero h1{font:600 clamp(38px,6vw,66px)/.98 'Hombre',serif;margin:0 0 13px;color:#f3e7d0;text-shadow:0 5px 24px #0008}.hero h2{font:500 clamp(18px,2.5vw,24px) 'Hombre',serif;color:var(--gold2);margin:13px 0 12px}.hero p{max-width:740px;margin:0 auto;color:#c5c4c0;font-size:13px;line-height:1.8}.rule{font-family:'Rupster',cursive;display:flex;align-items:center;gap:14px;justify-content:center;color:var(--gold);font:italic 15px 'Hombre';margin-top:17px}.rule:before,.rule:after{content:"";height:1px;width:58px;background:linear-gradient(90deg,transparent,var(--gold))}.rule:after{transform:rotate(180deg)}
+.progress-wrap{max-width:760px;margin:0 auto 20px;padding:14px 18px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(135deg,rgba(24,39,62,.82),rgba(11,22,39,.84));box-shadow:0 12px 34px #0002}.progress-top{display:flex;justify-content:space-between;align-items:center;color:#e8dcc6;font:500 17px 'Hombre';margin-bottom:9px}.progress-top strong{color:var(--gold2);font-weight:600}.bar{height:5px;border-radius:9px;background:#39465a;overflow:hidden}.bar span{display:block;height:100%;width:0;background:linear-gradient(90deg,#9e7846,#ead09a);box-shadow:0 0 12px #d8b779;transition:width .5s}
+.puzzle-shell{max-width:960px;margin:0 auto;position:relative;padding:13px;border:1px solid rgba(220,187,129,.38);border-radius:20px;background:linear-gradient(145deg,rgba(46,57,72,.78),rgba(9,18,32,.96));box-shadow:0 22px 70px #0007,inset 0 0 0 4px rgba(255,255,255,.018)}.puzzle-shell:before{content:"✧";position:absolute;left:50%;top:-12px;transform:translateX(-50%);color:var(--gold2);background:#15243d;padding:0 12px;font-size:17px}.puzzle-frame{position:relative;overflow:hidden;border-radius:11px;aspect-ratio:4/3;background:#000}.puzzle-frame svg{display:block;width:100%;height:100%}.piece{pointer-events:none}.piece-hit{fill:transparent;fill-opacity:1;pointer-events:all;stroke:#b9955c;stroke-opacity:.78;stroke-width:1.5;vector-effect:non-scaling-stroke;cursor:pointer;pointer-events:fill;transition:fill .18s,stroke .18s,stroke-width .18s,filter .18s}.piece-hit:hover,.piece-hit:focus{fill:rgba(240,212,154,.22);fill-opacity:1;stroke:#ffe4ad;stroke-opacity:1;stroke-width:3.5;filter:drop-shadow(0 0 7px #d9b16a);outline:none}.piece-hit:focus{stroke:#fff0c8;stroke-width:4}.piece-hit.is-open{cursor:pointer;stroke:#e8cc91;stroke-opacity:.58;stroke-width:1.5}.piece .shade{fill:#000;fill-opacity:1;stroke:none}.piece.open .shade{fill-opacity:0}.piece-image{pointer-events:none}.piece:not(.open) .piece-image{display:none}.hint{text-align:center;color:#c1bbaE;font-size:12px;margin:15px 0 0}.hint span{color:var(--gold2)}.actions{text-align:center;margin-top:20px;display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.reset-note{text-align:center;color:var(--muted);font-size:11px;margin:9px 0 0;line-height:1.5}.goldbtn{border:1px solid #c8a66c;background:linear-gradient(135deg,#d9bc86,#b38b52);color:#211a12;border-radius:999px;padding:12px 23px;font:700 12px Manrope;letter-spacing:.04em;cursor:pointer;box-shadow:0 8px 22px #0003;transition:transform .2s,filter .2s}.goldbtn:hover{transform:translateY(-2px);filter:brightness(1.08)}.quietbtn{border:1px solid var(--line);background:rgba(20,35,56,.8);color:var(--cream);border-radius:999px;padding:11px 19px;font:600 12px Manrope;cursor:pointer}.view{display:none}.view.active{display:block;animation:fade .35s ease}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.page-card{max-width:850px;margin:12px auto;padding:clamp(24px,5vw,48px);border:1px solid #b58d56;border-radius:12px;color:var(--ink);background:radial-gradient(ellipse at 50% 0%,#f7e9c9,#e8d5ae 68%,#d9c39a);box-shadow:0 20px 60px #0006;position:relative}.page-card:before{content:none}.page-card h2,.section-title{font:600 clamp(32px,5vw,48px) 'Hombre',serif;margin:0 0 18px}.page-card p{font:17px/1.75 'Romantica',serif;position:relative}#aboutView .page-card p:not(.eyebrow){font-size:18.5px;line-height:1.8;text-align:justify}.page-card p:last-child{margin-bottom:0}.section-intro{text-align:center;margin:0 auto 26px;max-width:720px}.section-intro h2{font:600 42px 'Hombre';margin:10px}.section-intro p{font-size:13px;color:#c9c4ba;line-height:1.8}.favorites-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}.favorite-card{border:1px solid var(--line);background:linear-gradient(145deg,rgba(31,48,72,.9),rgba(14,26,44,.94));padding:20px;border-radius:14px;box-shadow:0 12px 30px #0002}.favorite-card .small{color:var(--gold);font-size:10px;letter-spacing:.14em;text-transform:uppercase}.favorite-card h3{font:600 26px 'Hombre';margin:8px 0}.favorite-card p{font:15px/1.6 'Romantica';color:#d1cabb}.favorite-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.empty{text-align:center;padding:60px 20px;border:1px dashed var(--line);border-radius:18px;color:#d5cbb9}.empty .star{font-size:38px;color:var(--gold2)}
+.overlay{position:fixed;inset:0;z-index:50;background:rgba(3,8,16,.76);backdrop-filter:blur(5px);display:none;align-items:center;justify-content:center;padding:22px;overflow:auto}.overlay.show{display:flex;animation:fade .25s}.parchment{width:min(720px,100%);max-height:min(88vh,900px);overflow:auto;position:relative;padding:clamp(26px,5vw,52px);color:var(--ink);background:radial-gradient(ellipse at 50% 0%,#fff0cf 0,#eddbb8 62%,#d9c39a 100%);border:1px solid #c5a16b;border-radius:8px;box-shadow:0 28px 90px #000a;animation:unroll .72s cubic-bezier(.2,.8,.2,1)}.parchment:before{content:none}.parchment:after{content:"✧   ❧   ✧";display:block;position:relative;z-index:1;text-align:center;color:#9d794b;letter-spacing:.5em;font-size:17px;margin:26px 0 2px;pointer-events:none}.close{position:absolute;right:18px;top:14px;border:1px solid rgba(99,69,35,.3);background:rgba(255,255,255,.22);color:#5c4329;border-radius:50%;width:36px;height:36px;font-size:21px;cursor:pointer;z-index:2}.practice-kicker{text-transform:uppercase;letter-spacing:.22em;color:#967344;font-size:10px;text-align:center}.parchment h2{font:600 clamp(34px,5vw,48px) 'Hombre';text-align:center;margin:8px 30px 24px}.practice-body p{font:18px/1.75 'Romantica',serif;margin:0 0 15px}.phrase{box-sizing:border-box;width:100%;max-width:100%;margin:24px auto 0;padding:18px 20px;border-top:1px solid #b99b6c;border-bottom:1px solid #b99b6c;text-align:center;font:italic 22px/1.45 'Romantica';color:#77552f;overflow-wrap:anywhere}.modal-actions{position:relative;z-index:3;display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;width:100%;margin:30px auto 8px;padding:0;clear:both;border:0;background:none;box-shadow:none}.parchment>*{position:relative;z-index:1}.parchment .close{position:absolute;z-index:4}.reset-parchment{max-width:560px;text-align:center}.reset-parchment h2{margin-bottom:18px}.reset-copy{max-width:440px;margin:0 auto;text-align:center}.reset-copy p{margin-bottom:10px}.reset-actions{margin-top:26px}.reset-actions button{min-width:170px}
+.bookmark{border:1px solid #9d794b;background:rgba(255,255,255,.2);color:#634726;border-radius:999px;padding:11px 18px;font:600 12px Manrope;cursor:pointer}.bookmark.saved{background:#6d512f;color:#fff0d3}.toast{position:fixed;z-index:80;bottom:24px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#172841;border:1px solid var(--line);color:#f1e3c8;border-radius:999px;padding:11px 18px;font-size:12px;transition:.3s;box-shadow:0 10px 28px #0005}.toast.show{opacity:1;transform:translate(-50%,0)}
+.final-card{text-align:center}.final-card .full-art{width:min(620px,100%);border:5px solid #b58c53;border-radius:8px;box-shadow:0 15px 35px #0004;margin:8px auto 22px;display:block}.final-card p{text-align:left}.final-card .closing{font:italic 24px 'Hombre';text-align:center;color:#76552f}.footer{text-align:center;color:#888f9a;font-size:10px;letter-spacing:.12em;margin-top:38px}
+@keyframes unroll{0%{opacity:0;transform:translateY(35px) scaleY(.12);transform-origin:top}55%{opacity:1;transform:translateY(-5px) scaleY(1.02)}100%{transform:translateY(0) scaleY(1)}}
+@media(max-width:650px){.modal-actions{gap:8px;margin-top:22px;padding:10px 0}.modal-actions button{max-width:100%;white-space:normal}.nav{padding:10px 12px}.brandmark{display:none}.nav button{padding:8px 10px;font-size:11px}.nav .navlabel{display:none}.nav .count{font-size:10px}main{padding:22px 12px 55px}.hero{margin:10px auto 22px}.hero p{font-size:12px}.puzzle-shell{padding:7px;border-radius:13px}.puzzle-frame{border-radius:7px}.progress-wrap{padding:12px 14px}.progress-top{font-size:15px}.hint{font-size:11px}.parchment{padding:32px 23px}.practice-body p{font-size:17px}.phrase{font-size:20px}.section-intro h2{font-size:34px}.page-card p{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+.home-brand{border:0;background:transparent;padding:0;cursor:pointer;transition:color .2s,transform .2s}
+.home-brand:hover{color:#fff0d2;transform:translateY(-1px)}
+.home-brand:focus-visible,.page-close:focus-visible{outline:2px solid var(--gold2);outline-offset:4px}
+.page-close{position:absolute;top:18px;right:18px;width:38px;height:38px;border:1px solid rgba(157,121,75,.45);border-radius:50%;background:rgba(255,248,232,.55);color:#77552f;font:24px/1 'Romantica',serif;cursor:pointer;display:grid;place-items:center;z-index:2;transition:background .2s,transform .2s}
+.page-close:hover{background:rgba(255,248,232,.9);transform:rotate(90deg)}
+#aboutView .page-card{padding-top:58px}
+@media(max-width:600px){.page-close{top:12px;right:12px;width:34px;height:34px}#aboutView .page-card{padding-top:52px}}
+</style></head>
+<body>
+<header class="topbar"><nav class="nav" aria-label="Основная навигация"><div class="navleft"><button class="brandmark home-brand" id="homeNav" type="button" aria-label="Вернуться к картине">✧ Зимняя библиотека</button><button id="aboutNav">О проекте</button></div><div class="navright"><button class="iconbtn" id="musicToggle" title="Включить музыку" aria-label="Включить музыку">♫ <span class="navlabel" id="musicLabel">Музыка</span></button><button id="favoritesNav">♧ <span class="navlabel">Избранное</span><span class="count" id="favCount">0</span></button></div></nav></header>
+<main>
+<section class="hero"><p class="eyebrow">✧ Зимняя история начинается ✧</p><h1>Открой свой тёплый декабрь</h1><p>За каждым кусочком этой картины скрывается маленькая история. Открывай их в любом порядке, собирай волшебный зимний мир и находи свои поводы для тепла.</p><div class="rule">31 фрагмент · 31 практика · одна большая история</div></section>
+<section id="calendarView" class="view active"><div class="progress-wrap"><div class="progress-top"><span id="progressText">Открыто 0 из 31 кусочка</span><strong id="progressPct">0%</strong></div><div class="bar"><span id="progressBar"></span></div></div><div class="puzzle-shell"><div class="puzzle-frame"><svg id="puzzle" viewBox="0 0 1000 750" role="group" aria-label="Пазл из 31 фрагмента зимней иллюстрации" preserveAspectRatio="xMidYMid meet"><defs><filter id="glow"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs></svg></div></div><p class="hint"><span>✧</span> Выбирай любой фрагмент — порядок открытий только твой <span>✧</span></p><div class="actions"><button class="quietbtn" id="showFinalBtn" style="display:none">Посмотреть финальное послание</button><button class="quietbtn" id="resetProgressBtn" type="button">↺ Сбросить прогресс</button></div><p class="reset-note">Сброс вернёт все фрагменты к чёрному фону. Избранное и настройки музыки сохранятся.</p></section>
+<section id="favoritesView" class="view"><div class="section-intro"><p class="eyebrow">Сохранённые мгновения</p><h2>Твои любимые находки</h2><p>Здесь собраны практики, которые захотелось сохранить. Возвращайся к ним в любое время.</p></div><div id="favoritesContent"></div></section>
+<section id="aboutView" class="view"><article class="page-card"><button class="page-close" id="closeAbout" type="button" aria-label="Вернуться к картине" title="Вернуться к картине">×</button><p class="eyebrow" style="color:#967344;text-align:center">✧ Несколько слов перед началом ✧</p><h2>Добро пожаловать в волшебный декабрь</h2><p>Говорят, в старых книгах иногда прячутся истории, которые открываются не сразу. Стоит найти нужную страницу — и за ней обнаруживается целый мир.</p><p>Этот календарь устроен примерно так же.</p><p>Перед тобой — большая картина из 31 фрагмента, на которой за каждым кусочком ждёт своя маленькая история: практика, приятное занятие или идея, для которой достаточно нескольких свободных минут.</p><p>Нажми на любой фрагмент — и он откроет тебе часть волшебного зимнего мира. Вместе с картинкой появится небольшая практика, которую можно попробовать в этот день или оставить на потом.</p><p>Здесь живут старинные книги, заснеженные башни, огни в окнах, загадочные узоры и, возможно, несколько необычных обитателей. А&nbsp;ещё здесь есть место самым обычным вещам: чашке любимого напитка, прогулке, музыке, доброму сообщению и тихому вечеру.</p><p>Открывай фрагменты в любом порядке, добавляй понравившиеся практики в Избранное и возвращайся к ним, когда захочется.</p><p>Не нужно торопиться или обязательно открывать по одному кусочку каждый день. Пусть эта история складывается в своём ритме.</p><p>Когда откроются все 31 фрагмент, перед тобой появится целая картина и финальное послание.</p><p style="font-weight:600;text-align:center">Волшебство начинается с одного маленького открытия. Какой кусочек выберешь первым?</p></article></section>
+<section id="finalView" class="view"><article class="page-card final-card"><p class="eyebrow" style="color:#967344">✧ Последняя страница открыта ✧</p><h2>Твой декабрь собран!</h2><img class="full-art" src="winter-world.webp" data-fallback-src="winter-world.jpg" alt="Полная иллюстрация волшебной зимней библиотеки"><h2>Посмотри, какой декабрь у тебя получился!</h2><p>Перед тобой больше не россыпь отдельных кусочков, а целая картина. В ней есть снег за окном, тёплый свет, старинные башни и множество маленьких деталей.</p><p>Каждый открытый фрагмент — это маленькая история. Где-то нашлось время для прогулки, где-то — для чашки чая, любимой музыки, доброго сообщения или нескольких минут тишины. Что-то получилось попробовать, что-то, возможно, просто приятно было прочитать.</p><p>У каждого был свой порядок, свои любимые кусочки и свой декабрь. И теперь эта картина собрана именно так, как сложилось у тебя.</p><p>Спасибо, что был здесь, открывал новые фрагменты и собирал эту историю вместе с нами.</p><p>Пусть оставшиеся дни зимы будут наполнены тем, что тебе дорого: хорошими встречами, вкусной едой, уютными вечерами, неожиданными радостями и временем для себя.</p><p>А эту картину можно оставить себе на память: декабрь складывается из множества маленьких моментов. И среди них всегда может найтись что-то тёплое.</p><p class="closing">Твой декабрь собран. И он получился особенным.</p><div class="modal-actions"><button class="goldbtn" id="finalBack">Вернуться к картине</button><button class="quietbtn" id="finalFav">Избранное</button></div></article></section>
+<div class="footer">СОЗДАНО С ТЕПЛОМ · 31 МАЛЕНЬКОЕ ОТКРЫТИЕ</div>
+</main>
+<div class="overlay" id="practiceOverlay" role="dialog" aria-modal="true" aria-labelledby="practiceTitle"><article class="parchment"><button class="close" id="closePractice" aria-label="Закрыть">×</button><div class="practice-kicker" id="practiceKicker">История зимней библиотеки</div><h2 id="practiceTitle"></h2><div class="practice-body" id="practiceBody"></div><div class="phrase" id="practicePhrase"></div><div class="modal-actions"><button class="bookmark" id="bookmarkBtn">♧ В избранное</button><button class="quietbtn" id="doneBtn">Закрыть историю</button></div></article></div>
+<div class="overlay" id="resetOverlay" role="dialog" aria-modal="true" aria-labelledby="resetTitle">
+ <article class="parchment reset-parchment">
+  <div class="practice-kicker">✧ Зимняя библиотека ✧</div>
+  <h2 id="resetTitle">Начать сначала?</h2>
+  <div class="practice-body reset-copy"><p>Все 31 фрагмент снова станут чёрными, а назначения практик перемешаются заново.</p><p>Избранное и настройки музыки сохранятся.</p></div>
+  <div class="modal-actions reset-actions">
+   <button class="goldbtn" id="confirmResetBtn">Сбросить прогресс</button>
+   <button class="bookmark" id="cancelResetBtn">Оставить как есть</button>
+  </div>
+ </article>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<audio id="backgroundMusic" src="winter-music.mp3" loop preload="none"></audio>
+<script type="application/json" id="practiceData">[
+  {
+    "id": 1,
+    "title": "Первый огонёк",
+    "intro": "Устройся так, чтобы тебе было удобно. Если хочется, зажги свечу или включи небольшой тёплый свет. Посмотри на него несколько мгновений. Представь, что этот огонёк — нечто очень небольшое, но",
+    "paragraphs": [
+      "Устройся так, чтобы тебе было удобно. Если хочется, зажги свечу или включи небольшой тёплый свет. Посмотри на него несколько мгновений. Представь, что этот огонёк — нечто очень небольшое, но настоящее, что продолжает светить даже тогда, когда вокруг темно.",
+      "Подумай: что сейчас в твоей жизни похоже на этот огонёк? Может быть, это человек, к которому хочется возвращаться, дело, которое по-прежнему радует, воспоминание или тихая надежда. Не ищи что-то большое и значительное. Возможно, твой огонёк совсем маленький.",
+      "Побудь с этой мыслью. Позволь себе не решать сегодня всё, что кажется сложным. Иногда достаточно знать, что где-то внутри или рядом есть хотя бы одна точка света."
+    ],
+    "phrase": "«Даже маленького огонька достаточно, чтобы темнота перестала быть бесконечной»."
+  },
+  {
+    "id": 2,
+    "title": "Ревизия света",
+    "intro": "В тёмные дни бывает непросто заметить хорошее. Усталость, короткий световой день и бесконечные заботы словно заслоняют всё, что могло бы порадовать. Сегодня попробуй ненадолго изменить напра",
+    "paragraphs": [
+      "В тёмные дни бывает непросто заметить хорошее. Усталость, короткий световой день и бесконечные заботы словно заслоняют всё, что могло бы порадовать. Сегодня попробуй ненадолго изменить направление внимания.",
+      "Вспомни три момента из последних недель, когда тебе было хорошо. Не обязательно счастливо или беззаботно — просто немного легче, спокойнее, теплее. Возможно, кто-то сказал нужные слова. Возможно, ты возвращался домой после прогулки, слушал музыку или смеялся над чем-то совершенно незначительным.",
+      "Постарайся вспомнить не только само событие, но и то, как ты чувствовал себя в тот момент. Где находился? Что видел вокруг? Какие звуки слышал?",
+      "Не нужно убеждать себя, что всё прекрасно. Достаточно признать: в жизни есть не только трудные моменты. Хорошее тоже происходит, и оно заслуживает места в памяти."
+    ],
+    "phrase": "«Я разрешаю себе замечать свет, даже если сейчас вокруг много темноты»."
+  },
+  {
+    "id": 3,
+    "title": "Объятие-бабочка",
+    "intro": "Найди спокойное место и устройся поудобнее. Скрести руки на груди, положив ладони на плечи или чуть ниже, на предплечья. Если такое положение некомфортно, просто положи одну ладонь на грудь,",
+    "paragraphs": [
+      "Найди спокойное место и устройся поудобнее. Скрести руки на груди, положив ладони на плечи или чуть ниже, на предплечья. Если такое положение некомфортно, просто положи одну ладонь на грудь, а другую на живот.",
+      "Начни очень мягко и поочерёдно похлопывать себя ладонями — сначала одной, затем другой. Движения могут быть едва заметными. Не нужно соблюдать ритм или считать повторения. Просто обрати внимание на ощущения от прикосновений.",
+      "Постепенно позволь дыханию стать спокойнее. Представь, что сейчас тебе не нужно никуда спешить, ничего доказывать и ни с чем справляться в одиночку. Можно просто быть здесь.",
+      "Вспомни, как ощущается забота, когда кто-то относится к тебе бережно. Не обязательно представлять конкретного человека. Попробуй на несколько мгновений самому стать для себя таким присутствием — спокойным, внимательным и добрым."
+    ],
+    "phrase": "«Мне не нужно ждать тепла извне, чтобы хотя бы немного согреть себя»."
+  },
+  {
+    "id": 4,
+    "title": "Письмо Зиме",
+    "intro": "Представь, что зима — давняя знакомая, с которой можно поговорить начистоту. Она приходит каждый год, иногда приносит красоту и тишину, иногда — усталость, одиночество и желание поскорее дож",
+    "paragraphs": [
+      "Представь, что зима — давняя знакомая, с которой можно поговорить начистоту. Она приходит каждый год, иногда приносит красоту и тишину, иногда — усталость, одиночество и желание поскорее дождаться весны.",
+      "Попробуй написать ей письмо. Расскажи, как ты встретил этот декабрь. Что в нём радует, а что даётся непросто? Чего тебе не хватает в это время года? Может быть, хочется больше света, близости, покоя, движения или ощущения, что впереди есть что-то хорошее.",
+      "Не старайся писать красиво. Не подбирай правильные слова. Пусть это будет честный разговор, в котором можно сказать даже то, что обычно остаётся невысказанным.",
+      "В конце попробуй попросить у этой зимы что-нибудь для себя. Не обязательно большое. Может быть, немного терпения, несколько тихих вечеров или способность чаще замечать хорошее."
+    ],
+    "phrase": "«Я могу встретить эту зиму не так, как от меня ждут, а так, как мне сейчас нужно»."
+  },
+  {
+    "id": 5,
+    "title": "Поймать свет",
+    "intro": "Сегодня попробуй посмотреть на привычный мир чуть внимательнее. Найди место, где можно остановиться: у окна, на улице, в дороге или во время прогулки.",
+    "paragraphs": [
+      "Сегодня попробуй посмотреть на привычный мир чуть внимательнее. Найди место, где можно остановиться: у окна, на улице, в дороге или во время прогулки.",
+      "Посмотри на свет. Как он ложится на предметы? Меняется ли цвет неба? Есть ли отражения в стёклах, огоньки в окнах, блеск на мокром асфальте? Может быть, ты заметишь что-то совсем незаметное для других.",
+      "Не нужно искать красоту специально. Просто смотри, позволяя взгляду задерживаться на том, что привлекает внимание.",
+      "А теперь подумай: когда в последний раз ты по-настоящему замечал окружающий мир, а не просто проходил сквозь него, занятый мыслями? Что меняется внутри, когда хотя бы на минуту перестаёшь торопиться?",
+      "Побудь в этом наблюдении. Иногда мир не становится светлее — просто мы снова начинаем видеть его свет."
+    ],
+    "phrase": "«Я могу не ждать особенного дня, чтобы заметить красоту сегодняшнего»."
+  },
+  {
+    "id": 6,
+    "title": "Мой очаг",
+    "intro": "Представь место, в котором тебе по-настоящему спокойно. Это может быть реальная комната, дом из детских воспоминаний или совершенно вымышленное пространство. Как там пахнет? Какой свет? Каки",
+    "paragraphs": [
+      "Представь место, в котором тебе по-настоящему спокойно. Это может быть реальная комната, дом из детских воспоминаний или совершенно вымышленное пространство. Как там пахнет? Какой свет? Какие звуки? Есть ли рядом вещи, которые дороги тебе?",
+      "Постарайся почувствовать, что именно делает это место безопасным и уютным. Возможно, возможность закрыть дверь. Знакомые предметы. Отсутствие требований. Чувство, что здесь не нужно притворяться или соответствовать ожиданиям.",
+      "Теперь оглянись вокруг и подумай: что из этого ощущения можно понемногу перенести в свою сегодняшнюю жизнь? Не обязательно создавать идеальный дом. Иногда достаточно одного уголка, одной привычки, одного вечера без спешки.",
+      "Выбери что-то небольшое, что поможет почувствовать: у тебя есть место, куда можно вернуться и перевести дыхание."
+    ],
+    "phrase": "«Я имею право создавать пространство, в котором мне спокойно»."
+  },
+  {
+    "id": 7,
+    "title": "Ловец мыслей",
+    "intro": "Закрой глаза, если так комфортнее, и на несколько мгновений прислушайся к тому, что происходит внутри. Какие мысли приходят первыми? О чём ты думаешь чаще всего в последнее время? Какие разг",
+    "paragraphs": [
+      "Закрой глаза, если так комфортнее, и на несколько мгновений прислушайся к тому, что происходит внутри. Какие мысли приходят первыми? О чём ты думаешь чаще всего в последнее время? Какие разговоры мысленно продолжаешь, какие решения откладываешь, какие события снова и снова прокручиваешь?",
+      "Представь, что каждая мысль — это лист, плывущий по зимней реке. Ты можешь заметить его, рассмотреть и позволить ему двигаться дальше. Не нужно хватать каждый лист, разбирать его и немедленно принимать решение.",
+      "Если какая-то мысль особенно настойчива, не прогоняй её. Просто признай: да, сейчас меня это занимает. Возможно, этому действительно нужно внимание, но не обязательно прямо сейчас.",
+      "После медитации можно записать всё, что крутилось в голове. Иногда мысли становятся менее тяжёлыми, когда им больше не нужно бесконечно повторяться внутри."
+    ],
+    "phrase": "«Я могу замечать свои мысли, не следуя за каждой из них»."
+  },
+  {
+    "id": 8,
+    "title": "Дыхание медведя",
+    "intro": "Представь зимний лес. Всё вокруг постепенно затихает. Деревья стоят неподвижно, снег укрывает землю, а где-то в своём укрытии медведь готовится к долгому зимнему сну. Ему не нужно торопить в",
+    "paragraphs": [
+      "Представь зимний лес. Всё вокруг постепенно затихает. Деревья стоят неподвижно, снег укрывает землю, а где-то в своём укрытии медведь готовится к долгому зимнему сну. Ему не нужно торопить весну. Он не пытается быть активным каждый день. Он следует ритму, который сейчас подходит его природе.",
+      "Устройся поудобнее. Сделай спокойный вдох, затем мягкий выдох, чуть более продолжительный, если это приятно. Повтори несколько раз, не заставляя себя дышать глубже или медленнее, чем комфортно.",
+      "Понаблюдай за телом. Где накопилось напряжение? Что просит отдыха? Может быть, плечи, лицо, спина или просто вся голова, переполненная мыслями.",
+      "Представь, что на некоторое время тебе тоже можно перестать бороться с сезоном. Не нужно быть бодрым, деятельным и вдохновлённым каждый день. Иногда самое мудрое — позволить себе восстановиться."
+    ],
+    "phrase": "«Мне не нужно цвести круглый год. У меня есть право на время покоя»."
+  },
+  {
+    "id": 9,
+    "title": "Право на «ничего»",
+    "intro": "Вспомни, сколько всего ты обычно должен успеть. Сколько дел ждут завершения, сколько сообщений требуют ответа, сколько планов нужно удерживать в голове. Даже отдых иногда превращается в зада",
+    "paragraphs": [
+      "Вспомни, сколько всего ты обычно должен успеть. Сколько дел ждут завершения, сколько сообщений требуют ответа, сколько планов нужно удерживать в голове. Даже отдых иногда превращается в задачу, которую хочется выполнить правильно.",
+      "Сегодня попробуй представить время, в котором от тебя ничего не требуется.",
+      "Не нужно становиться лучше, читать полезную книгу, заниматься собой, наводить порядок или использовать свободные минуты с пользой. Можно просто сидеть. Смотреть в окно. Лежать. Слушать тишину.",
+      "Если появится беспокойная мысль о том, что ты теряешь время, не спорь с ней. Заметь её и вернись к ощущению настоящего момента.",
+      "Спроси себя: что произойдёт, если сегодня я хотя бы ненадолго перестану требовать от себя результата? Как ощущается день, в котором мне не нужно заслуживать право на отдых?"
+    ],
+    "phrase": "«Моя ценность не измеряется количеством сделанного»."
+  },
+  {
+    "id": 10,
+    "title": "Чай как ритуал",
+    "intro": "Приготовь себе любимый напиток. Постарайся сделать это не на автомате, а с вниманием к каждому движению. Услышь, как льётся вода. Почувствуй аромат чая, кофе или трав. Посмотри, как поднимае",
+    "paragraphs": [
+      "Приготовь себе любимый напиток. Постарайся сделать это не на автомате, а с вниманием к каждому движению. Услышь, как льётся вода. Почувствуй аромат чая, кофе или трав. Посмотри, как поднимается пар, как меняется цвет напитка.",
+      "Выбери чашку, которую приятно держать в руках. Найди место, где можно спокойно посидеть хотя бы несколько минут.",
+      "Сделай первый глоток и задержись на ощущениях. Тепло в ладонях, вкус, запах, ощущение спокойной паузы посреди дня.",
+      "Подумай: сколько маленьких моментов заботы о себе ты обычно пропускаешь, потому что спешишь? Как изменился бы твой день, если бы некоторые привычные действия стали не просто необходимостью, а возможностью немного побыть с собой?",
+      "Сегодня не нужно никуда торопиться. Пусть этот напиток станет маленьким напоминанием о том, что забота может быть очень простой."
+    ],
+    "phrase": "«Я могу превращать обычные мгновения в маленькие островки тепла»."
+  },
+  {
+    "id": 11,
+    "title": "Спасибо, тело",
+    "intro": "Найди удобное положение и на несколько мгновений направь внимание на своё тело. Не оценивай его и не пытайся что-то исправить. Просто почувствуй, что оно сейчас здесь, вместе с тобой.",
+    "paragraphs": [
+      "Найди удобное положение и на несколько мгновений направь внимание на своё тело. Не оценивай его и не пытайся что-то исправить. Просто почувствуй, что оно сейчас здесь, вместе с тобой.",
+      "Вспомни, сколько всего оно делает каждый день, часто оставаясь незамеченным. Оно помогает тебе ходить, обнимать близких, видеть лица, слышать музыку, чувствовать тепло чашки и запах зимнего воздуха.",
+      "Медленно переведи внимание от ступней к ногам, животу, груди, плечам, рукам и лицу. Где ощущается усталость? Где спокойно? Есть ли место, которому сейчас особенно хочется внимания?",
+      "Если хочется, положи ладонь на ту часть тела, которая просит заботы. Поблагодари её не за красоту, силу или соответствие каким-то ожиданиям, а просто за то, что она сопровождает тебя в жизни."
+    ],
+    "phrase": "«Моё тело — не задача, которую нужно решить, а часть меня, о которой можно заботиться»."
+  },
+  {
+    "id": 12,
+    "title": "Человек-огонёк",
+    "intro": "Вспомни человека, рядом с которым когда-то становилось легче. Возможно, он умел слушать, не перебивая. Мог рассмешить в трудный день. Просто находился рядом, когда не требовалось никаких объ",
+    "paragraphs": [
+      "Вспомни человека, рядом с которым когда-то становилось легче. Возможно, он умел слушать, не перебивая. Мог рассмешить в трудный день. Просто находился рядом, когда не требовалось никаких объяснений.",
+      "Попробуй вспомнить не только его образ, но и то ощущение, которое возникало рядом с ним. Что именно согревало? Спокойствие? Принятие? Возможность быть собой? Чувство, что тебя помнят?",
+      "Теперь подумай, есть ли сегодня в твоей жизни люди, с которыми можно разделить хотя бы маленькую часть этого тепла. Может быть, кому-то хочется написать. Может быть, давно пора позвонить. А может быть, сейчас достаточно просто с благодарностью вспомнить человека из прошлого.",
+      "И ещё один вопрос: можешь ли ты сам иногда быть таким человеком — не спасать, не давать советы, а просто присутствовать и слушать?"
+    ],
+    "phrase": "«Иногда самое большое тепло — это чьё-то тихое присутствие»."
+  },
+  {
+    "id": 13,
+    "title": "Оберег в кармане",
+    "intro": "Вспомни предмет, который имеет для тебя особенное значение. Это может быть старая фотография, украшение, камешек, письмо, книга или совершенно обычная вещь, связанная с важным воспоминанием.",
+    "paragraphs": [
+      "Вспомни предмет, который имеет для тебя особенное значение. Это может быть старая фотография, украшение, камешек, письмо, книга или совершенно обычная вещь, связанная с важным воспоминанием.",
+      "Возьми её в руки, если она рядом. Рассмотри внимательно. Вспомни, откуда она появилась и почему осталась с тобой. Какие чувства вызывает? С каким временем, человеком или событием связана?",
+      "Подумай, что именно ты хочешь сохранить из этой истории. Не обязательно сам предмет. Возможно, это чувство близости, смелость, надежда, ощущение дома или напоминание о том, что однажды ты уже справился с непростым временем.",
+      "Выбери маленькую вещь, которую можно носить с собой или хранить рядом. Пусть она напоминает не о необходимости быть сильным, а о том, что в твоей жизни уже есть то, на что можно опереться."
+    ],
+    "phrase": "«Я могу брать с собой не только вещи, но и то хорошее, что они мне напоминают»."
+  },
+  {
+    "id": 14,
+    "title": "Пять, четыре, три, два, один",
+    "intro": "Когда вокруг слишком много мыслей, иногда полезно вернуться к тому, что происходит прямо сейчас. Не пытайся прогнать тревогу или заставить себя успокоиться. Просто ненадолго переключи вниман",
+    "paragraphs": [
+      "Когда вокруг слишком много мыслей, иногда полезно вернуться к тому, что происходит прямо сейчас. Не пытайся прогнать тревогу или заставить себя успокоиться. Просто ненадолго переключи внимание на окружающий мир.",
+      "Медленно назови про себя пять вещей, которые видишь. Рассмотри их форму, цвет, свет и детали. Затем найди четыре ощущения в теле: прикосновение одежды, опору под ногами, тепло рук, движение воздуха на коже.",
+      "Прислушайся к трём звукам. Может быть, это шум улицы, тиканье часов или собственное дыхание. Заметь два запаха, если они есть. И наконец, обрати внимание на один вкус или просто на ощущение во рту.",
+      "Не обязательно найти всё идеально. Если какой-то пункт не получается, пропусти его.",
+      "Ты находишься здесь, в конкретном месте, в конкретном мгновении. И прямо сейчас можно просто быть."
+    ],
+    "phrase": "«Когда мысли уносят далеко, я могу мягко возвращаться к настоящему»."
+  },
+  {
+    "id": 15,
+    "title": "Музыка для согрева",
+    "intro": "Выбери музыку, которая соответствует твоему сегодняшнему состоянию. Не обязательно включать что-то радостное или бодрое. Иногда хочется грустной мелодии, иногда — чего-то спокойного, иногда ",
+    "paragraphs": [
+      "Выбери музыку, которая соответствует твоему сегодняшнему состоянию. Не обязательно включать что-то радостное или бодрое. Иногда хочется грустной мелодии, иногда — чего-то спокойного, иногда — музыки, которая напоминает о давно прошедшем времени.",
+      "Перед началом прослушивания спроси себя: чего мне сейчас хочется от этой музыки? Утешения? Тишины? Воспоминаний? Возможности немного погрустить? Или ощущения, что жизнь продолжается?",
+      "Включи композицию и постарайся не заниматься ничем другим. Слушай звуки, паузы, голоса и инструменты. Замечай, что происходит внутри, но не пытайся управлять своими чувствами.",
+      "Если музыка вызывает воспоминания, позволь им прийти. Если хочется закрыть глаза — закрой. Если хочется сменить композицию — это тоже нормально.",
+      "Пусть музыка побудет рядом с тобой, не требуя объяснений."
+    ],
+    "phrase": "«Мне не обязательно менять своё настроение. Иногда достаточно дать ему прозвучать»."
+  },
+  {
+    "id": 16,
+    "title": "Стряхнуть",
+    "intro": "Иногда мы незаметно для себя продолжаем носить с собой напряжение прошедшего дня: чужие слова, неприятные разговоры, ожидания, незавершённые дела. Кажется, будто всё это осталось позади, но ",
+    "paragraphs": [
+      "Иногда мы незаметно для себя продолжаем носить с собой напряжение прошедшего дня: чужие слова, неприятные разговоры, ожидания, незавершённые дела. Кажется, будто всё это осталось позади, но тело всё ещё помнит.",
+      "Встань, если есть такая возможность. Мягко встряхни кисти рук, плечи, ноги. Позволь движениям быть свободными и естественными. Можно потянуться, покрутить плечами, немного пройтись по комнате.",
+      "Затем остановись и сделай спокойный выдох.",
+      "Представь, что вместе с движениями ты стряхиваешь с себя то, что не хочется нести дальше. Не нужно заставлять себя забывать или делать вид, что ничего не произошло. Можно признать: этот день был таким, каким был. Некоторые вещи ещё требуют внимания, но прямо сейчас не обязательно удерживать их всем телом.",
+      "Спроси себя: что из сегодняшнего дня я хочу оставить здесь, а что действительно важно взять с собой?"
+    ],
+    "phrase": "«Я могу нести свой опыт, не удерживая каждое напряжение»."
+  },
+  {
+    "id": 17,
+    "title": "Список «приятно»",
+    "intro": "Иногда, когда становится темно и холодно, внимание постепенно привыкает искать то, что не получилось, что нужно исправить и о чём стоит беспокоиться. Сегодня попробуй вспомнить другую сторон",
+    "paragraphs": [
+      "Иногда, когда становится темно и холодно, внимание постепенно привыкает искать то, что не получилось, что нужно исправить и о чём стоит беспокоиться. Сегодня попробуй вспомнить другую сторону своей жизни.",
+      "Устройся поудобнее и составь список вещей, которые тебе приятны. Не только больших событий, но и самых простых ощущений: запах свежего хлеба, мягкий шарф, знакомая улица, любимая песня, горячий душ, снег за окном, разговор перед сном.",
+      "Не ограничивай себя десятью пунктами, если хочется написать больше. Не оценивай, насколько эти вещи важны или значительны. Если они приносят тебе удовольствие, этого достаточно.",
+      "Посмотри на получившийся список. В нём может оказаться больше тепла, чем ты ожидал.",
+      "Выбери одну вещь, которой хочется уделить внимание в ближайшие дни. Не как обязательное задание, а как маленькую возможность позаботиться о себе."
+    ],
+    "phrase": "«Маленькие радости не становятся менее важными оттого, что они маленькие»."
+  },
+  {
+    "id": 18,
+    "title": "Друг внутри",
+    "intro": "Представь, что к тебе пришёл близкий человек и рассказал о том, что ему тяжело. Он устал, сомневается в себе, совершил ошибку или не справился с тем, что планировал.",
+    "paragraphs": [
+      "Представь, что к тебе пришёл близкий человек и рассказал о том, что ему тяжело. Он устал, сомневается в себе, совершил ошибку или не справился с тем, что планировал.",
+      "Как бы ты с ним поговорил? Стал бы упрекать за слабость? Напоминать обо всём, что он должен был сделать лучше? Или сначала выслушал бы, дал возможность выдохнуть и сказал, что трудный период не делает его хуже?",
+      "Теперь попробуй мысленно поменяться местами. Представь, что всё это рассказываешь ты сам. Какие слова тебе хотелось бы услышать?",
+      "Возможно, к себе ты привык относиться строже, чем к другим. Не нужно немедленно менять эту привычку. Просто попробуй сегодня хотя бы немного смягчить внутренний разговор.",
+      "Выбери одну фразу, которую хотелось бы услышать от близкого друга, и оставь её себе."
+    ],
+    "phrase": "«Я тоже заслуживаю того понимания, которое так легко дарю другим»."
+  },
+  {
+    "id": 19,
+    "title": "Закат без экрана",
+    "intro": "Представь, что сегодня у тебя есть небольшое пространство времени, которое не принадлежит ни новостям, ни сообщениям, ни чужим историям. В нём нет необходимости быть на связи, что-то проверя",
+    "paragraphs": [
+      "Представь, что сегодня у тебя есть небольшое пространство времени, которое не принадлежит ни новостям, ни сообщениям, ни чужим историям. В нём нет необходимости быть на связи, что-то проверять или успевать за происходящим.",
+      "Отложи телефон хотя бы на пятнадцать минут. Если можешь, выйди на прогулку или подойди к окну. Посмотри, как меняется свет. Прислушайся к звукам вокруг. Заметь, что происходит с небом, улицами и людьми.",
+      "Поначалу может возникнуть желание снова взять телефон. Не ругай себя за это. Просто обрати внимание, как часто рука тянется к экрану, когда появляется пауза.",
+      "Спроси себя: чего мне обычно не хватает в такие моменты? Отдыха? Общения? Ощущения, что я ничего не пропускаю? Или возможности ненадолго забыть о собственных мыслях?",
+      "Не обязательно искать окончательный ответ. Сегодня достаточно побыть в мире, который существует за пределами экрана."
+    ],
+    "phrase": "«Я могу возвращать себе внимание и время»."
+  },
+  {
+    "id": 20,
+    "title": "Знакомство с темнотой",
+    "intro": "В декабре темнота приходит рано. Иногда она кажется уютной, иногда — тяжёлой и бесконечной. Попробуй сегодня не торопиться от неё отворачиваться.",
+    "paragraphs": [
+      "В декабре темнота приходит рано. Иногда она кажется уютной, иногда — тяжёлой и бесконечной. Попробуй сегодня не торопиться от неё отворачиваться.",
+      "Вечером приглуши свет, оставив одну лампу или гирлянду. Устройся поудобнее и некоторое время просто наблюдай за тем, как выглядит комната в полумраке.",
+      "Вспомни, что темнота не всегда означает отсутствие жизни. Ночью отдыхают деревья, спят животные, затихают улицы. Не всё должно быть заметным и активным каждую минуту.",
+      "Подумай, как ты сам относишься к периодам, когда становится меньше сил, желаний и ясности. Позволяешь ли себе замедлиться или начинаешь тревожиться, что теряешь время?",
+      "Может быть, сегодня можно не бороться с собственной тишиной. Не требовать от себя немедленного вдохновения. Просто признать, что сейчас такой сезон — и у него тоже есть своё место в жизни."
+    ],
+    "phrase": "«Не всякая темнота требует, чтобы её немедленно разогнали»."
+  },
+  {
+    "id": 21,
+    "title": "Самая длинная ночь",
+    "intro": "Представь самую длинную ночь в году. За окном темно, мир словно замедлился, а впереди ещё много часов до рассвета. В такие моменты легко поверить, что темнота будет продолжаться бесконечно.",
+    "paragraphs": [
+      "Представь самую длинную ночь в году. За окном темно, мир словно замедлился, а впереди ещё много часов до рассвета. В такие моменты легко поверить, что темнота будет продолжаться бесконечно.",
+      "Вспомни один из непростых периодов своей жизни, который уже остался позади. Не обязательно самый тяжёлый. Просто время, когда было трудно, когда не хватало сил или казалось, что ничего не меняется.",
+      "Что помогло тебе пройти через него? Возможно, поддержка близких, маленькие ежедневные привычки, работа, прогулки, чувство юмора или просто время. Может быть, ты даже не заметил, как постепенно стало легче.",
+      "Не обесценивай то, что тогда помогало. И не требуй от себя сейчас такой же стойкости, если сил меньше.",
+      "Посмотри на свой прошлый опыт с благодарностью. Ты уже знаешь, что жизнь может меняться, даже если в самый тёмный момент этого не видно."
+    ],
+    "phrase": "«Я не обязан видеть рассвет, чтобы знать: ночь не вечна»."
+  },
+  {
+    "id": 22,
+    "title": "Свет прибывает",
+    "intro": "После самой длинной ночи свет начинает постепенно возвращаться. Сначала почти незаметно: день становится чуть длиннее, утро приходит немного раньше, а перемены трудно разглядеть без внимания",
+    "paragraphs": [
+      "После самой длинной ночи свет начинает постепенно возвращаться. Сначала почти незаметно: день становится чуть длиннее, утро приходит немного раньше, а перемены трудно разглядеть без внимания.",
+      "Подумай о своей жизни. Есть ли в ней что-то, что тоже меняется постепенно? Может быть, ты стал спокойнее относиться к определённым вещам. Научился говорить о своих желаниях. Перестал тратить столько сил на то, что невозможно контролировать. Или просто начал замечать, когда тебе нужен отдых.",
+      "Не ищи больших достижений. Иногда внутренние перемены настолько тихие, что их легко пропустить.",
+      "Вспомни себя несколько месяцев назад. Что тогда занимало мысли? Что казалось особенно трудным? Что сегодня воспринимается иначе?",
+      "Позволь себе заметить пройденный путь. Даже если впереди ещё много неизвестного, это не отменяет того, что уже изменилось."
+    ],
+    "phrase": "«Иногда свет возвращается так постепенно, что мы замечаем его не сразу»."
+  },
+  {
+    "id": 23,
+    "title": "Что мне на самом деле нужно",
+    "intro": "Найди несколько минут тишины и задай себе вопрос: «Чего мне сейчас на самом деле не хватает?»",
+    "paragraphs": [
+      "Найди несколько минут тишины и задай себе вопрос: «Чего мне сейчас на самом деле не хватает?»",
+      "Не торопись отвечать. Иногда первым приходит привычное «надо больше успевать», «нужно собраться», «пора что-то менять». Попробуй заглянуть чуть глубже.",
+      "Может быть, тебе хочется, чтобы кто-то выслушал. Чтобы стало меньше обязательств. Чтобы можно было побыть одному или, наоборот, почувствовать близость. Может быть, не хватает движения, сна, тишины, признания, ясности или простого ощущения, что всё не зря.",
+      "Попробуй отделить то, чего действительно хочется, от того, что, как кажется, положено хотеть.",
+      "Не нужно сразу искать способ получить желаемое. Для начала достаточно честно признать свою потребность. Иногда мы долго устаём именно потому, что не разрешаем себе даже назвать то, чего нам не хватает."
+    ],
+    "phrase": "«Я могу услышать собственное желание, даже если пока не знаю, что с ним делать»."
+  },
+  {
+    "id": 24,
+    "title": "Письмо себе в весну",
+    "intro": "Представь, что прошло несколько месяцев. За окном весна, снег растаял, воздух стал другим, а дни постепенно наполнились светом.",
+    "paragraphs": [
+      "Представь, что прошло несколько месяцев. За окном весна, снег растаял, воздух стал другим, а дни постепенно наполнились светом.",
+      "Представь себя в этом времени. Как проходит твой обычный день? Что ты чувствуешь? Что из нынешних забот уже стало менее важным? Какие вещи хочется сохранить, несмотря на перемены?",
+      "Напиши себе письмо из сегодняшнего декабря в будущую весну. Расскажи, что сейчас происходит, о чём думаешь, чего боишься и на что надеешься. Не нужно изображать оптимизм. Пусть письмо будет настоящим.",
+      "Можешь оставить в нём несколько пожеланий: не забывать отдыхать, чаще встречаться с близкими, не торопить себя, замечать хорошее.",
+      "Закончи письмо словами, которые хотелось бы однажды прочитать в нужный момент."
+    ],
+    "phrase": "«Я могу быть бережным к себе не только сегодня, но и в будущем»."
+  },
+  {
+    "id": 25,
+    "title": "Тайный огонёк",
+    "intro": "Вспомни, каково это — получить неожиданное доброе внимание. Сообщение без повода, маленький подарок, помощь в нужный момент или просто улыбку от незнакомого человека. Иногда такие вещи остаю",
+    "paragraphs": [
+      "Вспомни, каково это — получить неожиданное доброе внимание. Сообщение без повода, маленький подарок, помощь в нужный момент или просто улыбку от незнакомого человека. Иногда такие вещи остаются в памяти надолго.",
+      "Сегодня подумай, кому ты мог бы подарить немного такого тепла. Не обязательно делать что-то большое. Можно написать человеку, которого давно не слышал, поблагодарить за что-то, помочь с небольшой задачей или оставить приятную записку.",
+      "Но прежде чем действовать, спроси себя: хочется ли мне сделать это искренне, без ожидания ответа или благодарности? Если да — позволь себе этот маленький жест.",
+      "А если сейчас нет сил заботиться о ком-то ещё, это тоже нормально. Можно направить доброту на себя.",
+      "Пусть сегодняшний огонёк будет не обязанностью, а свободным проявлением тепла."
+    ],
+    "phrase": "«Доброта не обязана быть большой, чтобы быть настоящей»."
+  },
+  {
+    "id": 26,
+    "title": "Тёплая история",
+    "intro": "У каждого есть воспоминания, к которым хочется возвращаться. Иногда они связаны с большими событиями, но чаще — с совершенно обычными днями.",
+    "paragraphs": [
+      "У каждого есть воспоминания, к которым хочется возвращаться. Иногда они связаны с большими событиями, но чаще — с совершенно обычными днями.",
+      "Вспомни один такой момент. Возможно, это зимний вечер из детства, поездка, разговор на кухне, прогулка с близким человеком или день, когда всё неожиданно сложилось хорошо.",
+      "Постарайся мысленно вернуться туда. Что было вокруг? Как выглядело место? Кто находился рядом? Какие запахи, звуки и мелочи ты помнишь?",
+      "Попробуй почувствовать не только радость от воспоминания, но и благодарность за то, что этот момент вообще случился и остался частью твоей истории.",
+      "Если захочется, запиши его или расскажи кому-нибудь. Иногда, делясь воспоминаниями, мы словно ненадолго возвращаемся в место, где нам было хорошо."
+    ],
+    "phrase": "«То, что однажды согрело меня, может продолжать согревать и сегодня»."
+  },
+  {
+    "id": 27,
+    "title": "Один ящик",
+    "intro": "Представь, что твоя внутренняя жизнь похожа на дом, в котором со временем накапливаются разные вещи. Некоторые дороги, некоторые давно не нужны, а какие-то просто лежат без внимания, потому ",
+    "paragraphs": [
+      "Представь, что твоя внутренняя жизнь похожа на дом, в котором со временем накапливаются разные вещи. Некоторые дороги, некоторые давно не нужны, а какие-то просто лежат без внимания, потому что до них всё не доходили руки.",
+      "Выбери сегодня один небольшой ящик, полку или уголок в доме. Начни разбирать его спокойно, без стремления сделать всё идеально.",
+      "Рассматривая вещи, замечай, что хочется оставить, а с чем уже можно попрощаться. Возможно, некоторые предметы напоминают о прошлом, которое больше не хочется удерживать. Другие связаны с мечтами, которые всё ещё важны.",
+      "Не обязательно выбрасывать что-то только ради порядка. Иногда достаточно просто посмотреть на вещи внимательнее.",
+      "Когда закончишь, подумай: есть ли что-то похожее в твоей жизни — дело, привычка, ожидание или обязательство, которому давно пора уделить внимание?",
+      "Начни с малого. Освобождение пространства не всегда требует больших решений."
+    ],
+    "phrase": "«Чтобы появилось место для нового, не обязательно разрушать всё старое»."
+  },
+  {
+    "id": 28,
+    "title": "Время для тревог",
+    "intro": "Иногда беспокойство занимает всё пространство внутри. Одна мысль цепляется за другую, события будущего начинают казаться уже происходящими, а попытки всё предусмотреть только утомляют.",
+    "paragraphs": [
+      "Иногда беспокойство занимает всё пространство внутри. Одна мысль цепляется за другую, события будущего начинают казаться уже происходящими, а попытки всё предусмотреть только утомляют.",
+      "Сегодня попробуй не прогонять тревожные мысли, а спокойно встретиться с ними.",
+      "Возьми лист бумаги и запиши то, что беспокоит. Не нужно подбирать формулировки или делать вид, что переживания незначительны. Пусть всё будет так, как есть.",
+      "Затем прочитай записи и посмотри на каждую отдельно. Есть ли здесь что-то, на что ты можешь повлиять сегодня? Есть ли маленький шаг, который поможет? А что относится к будущему, зависит от других людей или пока не имеет решения?",
+      "Не нужно заставлять себя перестать беспокоиться. Попробуй лишь вернуть себе границу между тем, что можно сделать, и тем, что сейчас невозможно контролировать.",
+      "В конце закрой записи и напомни себе: ты можешь вернуться к этим вопросам позже. Не обязательно решать всё в один вечер."
+    ],
+    "phrase": "«Я могу заботиться о том, что зависит от меня, и постепенно отпускать то, что мне неподвластно»."
+  },
+  {
+    "id": 29,
+    "title": "Что я преодолел",
+    "intro": "Мы часто помним о том, что ещё не получилось, и почти не замечаем того, с чем уже удалось справиться. Сегодня попробуй ненадолго повернуться к собственному прошлому с другой стороны.",
+    "paragraphs": [
+      "Мы часто помним о том, что ещё не получилось, и почти не замечаем того, с чем уже удалось справиться. Сегодня попробуй ненадолго повернуться к собственному прошлому с другой стороны.",
+      "Вспомни несколько ситуаций, которые когда-то казались трудными. Может быть, пришлось пережить перемены, принять непростое решение, начать сначала, попрощаться с кем-то или продолжать идти вперёд, когда совсем не было сил.",
+      "Не оценивай, насколько серьёзными эти события покажутся кому-то другому. Важно то, что они значили для тебя.",
+      "Подумай, что помогло пройти через них. Какие люди были рядом? Какие решения ты принимал? Что обнаружилось в тебе самом?",
+      "Возможно, ты увидишь, что в твоей истории уже немало выдержки, терпения и маленьких проявлений смелости.",
+      "Не нужно обещать себе, что теперь ты справишься со всем. Достаточно признать: у тебя есть собственный опыт, и он имеет значение."
+    ],
+    "phrase": "«Я — не только то, с чем мне ещё предстоит справиться, но и всё то, через что я уже прошёл»."
+  },
+  {
+    "id": 30,
+    "title": "Намерение вместо обещаний",
+    "intro": "В конце года легко увлечься обещаниями. Начать новую жизнь, стать организованнее, больше успевать, меньше ошибаться, изменить привычки. Иногда такие обещания рождаются не из желания, а из не",
+    "paragraphs": [
+      "В конце года легко увлечься обещаниями. Начать новую жизнь, стать организованнее, больше успевать, меньше ошибаться, изменить привычки. Иногда такие обещания рождаются не из желания, а из недовольства собой.",
+      "Сегодня попробуй отказаться от списка требований и прислушаться к тому, каким хотелось бы сделать своё ближайшее время.",
+      "Как ты хочешь себя чувствовать? Больше спокойствия? Свободы? Близости? Уверенности? Лёгкости? Может быть, хочется чаще замечать собственные желания и реже жить только из чувства долга.",
+      "Выбери одно намерение. Не цель, которую нужно обязательно выполнить, а направление, к которому хочется понемногу двигаться.",
+      "Например: «Я хочу чаще оставлять себе время», «Я хочу быть внимательнее к тому, что чувствую», «Я хочу не торопить события».",
+      "Подумай, какое небольшое действие могло бы поддержать это намерение. И помни: если однажды не получится, это не отменяет самого желания."
+    ],
+    "phrase": "«Мне не нужно давать себе новые обещания. Я могу выбрать направление и двигаться в своём ритме»."
+  },
+  {
+    "id": 31,
+    "title": "Тихая радость",
+    "intro": "Остановись и оглянись на этот декабрь. Не оценивай, насколько продуктивным, счастливым или удачным он получился. Не сравнивай его с чужими историями и ожиданиями.",
+    "paragraphs": [
+      "Остановись и оглянись на этот декабрь. Не оценивай, насколько продуктивным, счастливым или удачным он получился. Не сравнивай его с чужими историями и ожиданиями.",
+      "Вспомни, с чего всё начиналось. Какие мысли были в голове? Чего хотелось? Что казалось важным? Что изменилось за это время, пусть даже совсем немного?",
+      "Вспомни открытые фрагменты, прочитанные слова и моменты, когда ты находил несколько минут для себя. Возможно, не каждая практика оказалась близкой. Возможно, некоторые дни были совсем не такими, как хотелось. Это тоже часть твоей истории.",
+      "Положи ладонь на грудь или просто посиди в тишине. Поблагодари себя за то, что находил время останавливаться, замечать, вспоминать и прислушиваться к себе.",
+      "Подумай, что из этого декабря хочется забрать с собой дальше. Не обязательно целую привычку или большое обещание. Может быть, одну мысль, одно воспоминание или разрешение относиться к себе чуть бережнее.",
+      "Пусть эта история закончится не требованием стать лучше, а ощущением, что ты уже заслуживаешь тепла — не когда-нибудь потом, а сейчас."
+    ],
+    "phrase": "«Мне не нужно ждать весны, чтобы найти немного тепла внутри своей жизни»."
+  }
+]</script>
+<script>
+(()=>{
+const practices=JSON.parse(document.getElementById('practiceData').textContent);
+const KEY='warm-december-v1';
+const defaults={pieceMap:{},openedPieceIds:[],favoritePracticeIds:[],isFinalUnlocked:false,musicEnabled:false};
+let state=load();let activePractice=null;let returnTab='calendar';let activeTab='calendar';let toastTimer;
+function load(){try{const s=JSON.parse(localStorage.getItem(KEY)||'{}');const pieceMap=s.pieceMap||{};const validPracticeIds=new Set(practices.map(p=>p.id));const opened=[...new Set((s.openedPieceIds||[]).map(Number))].filter(id=>id>=1&&id<=31&&validPracticeIds.has(Number(pieceMap[id])));return {...defaults,...s,pieceMap,openedPieceIds:opened,favoritePracticeIds:[...new Set(s.favoritePracticeIds||[])].filter(id=>validPracticeIds.has(id))}}catch{return {...defaults}}}
+let storageWarningShown=false;
+function save(){
+ try{localStorage.setItem(KEY,JSON.stringify(state));return true}
+ catch(error){
+  console.warn('[Winter Library] Не удалось сохранить прогресс в localStorage:',error);
+  if(!storageWarningShown){storageWarningShown=true;const toast=document.getElementById('toast');if(toast){notify('Браузер не разрешил сохранение. Сайт продолжит работать, но прогресс может не сохраниться.')}}
+  return false;
+ }
+}
+function practiceForPiece(id){const existing=Number(state.pieceMap[id]);if(existing&&practices.some(p=>Number(p.id)===existing)&&!Object.entries(state.pieceMap).some(([other,pid])=>Number(other)!==Number(id)&&Number(pid)===existing))return practices.find(p=>Number(p.id)===existing);if(existing)delete state.pieceMap[id];const used=new Set(Object.entries(state.pieceMap).filter(([piece])=>Number(piece)!==Number(id)).map(([,pid])=>Number(pid)));const available=practices.filter(p=>!used.has(p.id));const pick=available[Math.floor(Math.random()*available.length)];if(!pick)return practices[0];state.pieceMap[id]=pick.id;save();return pick}
+const piecePaths = ["M 102.665 149.933 L 67.759 148.455 C 61.599 148.194 62.099 136.387 51.833 135.953 C 41.566 135.518 41.066 147.324 34.906 147.063 L 0.000 145.585 L 0.000 0.000 L 145.057 0.000 L 131.838 49.985 C 129.505 58.806 114.520 54.843 110.632 69.545 C 106.744 84.247 121.729 88.210 119.396 97.031 L 106.177 147.016 L 102.665 149.933 Z", "M 106.177 147.016 L 119.396 97.031 C 121.729 88.210 106.744 84.247 110.632 69.545 C 114.520 54.843 129.505 58.806 131.838 49.985 L 145.057 0.000 L 277.875 0.000 L 281.923 52.397 C 282.638 61.644 298.092 60.450 299.282 75.860 C 300.473 91.271 285.019 92.465 285.734 101.712 L 289.782 154.109 L 281.602 165.155 L 221.957 158.988 C 211.432 157.899 213.026 142.482 195.484 140.668 C 177.941 138.854 176.347 154.272 165.822 153.183 L 106.177 147.016 Z", "M 289.782 154.109 L 285.734 101.712 C 285.019 92.465 300.473 91.271 299.282 75.860 C 298.092 60.450 282.638 61.644 281.923 52.397 L 277.875 0.000 L 430.727 0.000 L 432.736 47.777 C 433.091 56.208 448.577 55.557 449.168 69.609 C 449.759 83.661 434.272 84.313 434.627 92.744 L 436.636 140.521 L 425.494 151.932 L 379.352 152.672 C 371.209 152.803 370.961 137.305 357.389 137.522 C 343.818 137.740 344.067 153.238 335.924 153.369 L 289.782 154.109 Z", "M 436.636 140.521 L 434.627 92.744 C 434.272 84.313 449.759 83.661 449.168 69.609 C 448.577 55.557 433.091 56.208 432.736 47.777 L 430.727 0.000 L 568.441 0.000 L 574.995 39.787 C 576.152 46.809 589.609 44.592 591.537 56.294 C 593.465 67.996 580.007 70.213 581.164 77.235 L 587.718 117.022 L 562.085 140.296 L 519.432 140.373 C 511.905 140.386 511.880 125.959 499.335 125.982 C 486.790 126.004 486.816 140.431 479.289 140.444 L 436.636 140.521 Z", "M 744.805 0.000 L 730.124 49.503 C 727.533 58.238 712.673 53.831 708.355 68.391 C 704.037 82.951 718.898 87.358 716.307 96.093 L 701.626 145.596 L 662.897 135.881 C 656.063 134.166 659.349 121.067 647.958 118.210 C 636.567 115.352 633.281 128.452 626.447 126.737 L 587.718 117.022 L 581.164 77.235 C 580.007 70.213 593.465 67.996 591.537 56.294 C 589.609 44.592 576.152 46.809 574.995 39.787 L 568.441 0.000 L 744.805 0.000 Z", "M 824.589 173.774 L 785.316 167.650 C 778.385 166.569 780.457 153.285 768.906 151.484 C 757.355 149.683 755.284 162.966 748.353 161.885 L 709.080 155.761 L 701.626 145.596 L 716.307 96.093 C 718.898 87.358 704.037 82.951 708.355 68.391 C 712.673 53.831 727.533 58.238 730.124 49.503 L 744.805 0.000 L 857.694 0.000 L 850.821 55.677 C 849.608 65.503 834.225 63.604 832.204 79.980 C 830.182 96.355 845.566 98.254 844.353 108.080 L 837.480 163.757 L 824.589 173.774 Z", "M 837.480 163.757 L 844.353 108.080 C 845.566 98.254 830.182 96.355 832.204 79.980 C 834.225 63.604 849.608 65.503 850.821 55.677 L 857.694 0.000 L 1000.000 0.000 L 1000.000 168.503 L 944.743 166.889 C 934.992 166.605 935.444 151.111 919.192 150.637 C 902.940 150.162 902.488 165.655 892.737 165.371 L 837.480 163.757 Z", "M 0.000 145.585 L 34.906 147.063 C 41.066 147.324 41.566 135.518 51.833 135.953 C 62.099 136.387 61.599 148.194 67.759 148.455 L 102.665 149.933 L 110.162 197.781 C 111.485 206.224 126.798 203.825 129.003 217.898 C 131.208 231.971 115.894 234.370 117.217 242.813 L 124.714 290.661 L 82.311 306.955 C 74.828 309.831 69.317 295.488 56.846 300.281 C 44.374 305.073 49.886 319.415 42.403 322.291 L 0.000 338.585 L 0.000 145.585 Z", "M 106.177 147.016 L 165.821 153.183 C 176.347 154.272 177.941 138.854 195.484 140.668 C 213.026 142.482 211.432 157.899 221.957 158.988 L 281.602 165.155 L 279.848 211.361 C 279.539 219.515 264.050 218.927 263.534 232.517 C 263.018 246.107 278.507 246.694 278.198 254.848 L 276.444 301.054 L 234.852 302.737 C 227.513 303.034 226.944 288.966 214.711 289.461 C 202.478 289.956 203.047 304.023 195.708 304.320 L 154.116 306.003 L 124.714 290.661 L 117.217 242.813 C 115.894 234.370 131.208 231.971 129.003 217.898 C 126.798 203.825 111.485 206.224 110.162 197.781 L 102.665 149.933 L 106.177 147.016 Z", "M 289.782 154.109 L 335.924 153.369 C 344.067 153.238 343.818 137.740 357.389 137.522 C 370.961 137.305 371.209 152.803 379.352 152.672 L 425.494 151.932 L 432.719 198.034 C 433.994 206.169 449.307 203.769 451.433 217.329 C 453.558 230.888 438.245 233.288 439.520 241.423 L 446.745 287.525 L 431.482 304.920 L 384.001 309.230 C 375.622 309.990 374.221 294.553 360.255 295.821 C 346.290 297.088 347.691 312.525 339.312 313.286 L 291.831 317.595 L 276.444 301.054 L 278.198 254.848 C 278.507 246.694 263.018 246.107 263.534 232.517 C 264.050 218.927 279.539 219.515 279.848 211.361 L 281.602 165.155 L 289.782 154.109 Z", "M 446.745 287.525 L 439.520 241.423 C 438.245 233.288 453.558 230.888 451.433 217.329 C 449.307 203.769 433.994 206.169 432.719 198.034 L 425.494 151.932 L 436.636 140.521 L 479.289 140.444 C 486.816 140.431 486.790 126.004 499.335 125.982 C 511.880 125.959 511.905 140.386 519.432 140.373 L 562.085 140.296 L 559.756 184.913 C 559.345 192.787 544.254 191.999 543.569 205.122 C 542.884 218.244 557.975 219.032 557.564 226.906 L 555.235 271.523 L 518.348 276.964 C 511.839 277.924 509.999 265.447 499.150 267.048 C 488.301 268.648 490.141 281.124 483.632 282.084 L 446.745 287.525 Z", "M 555.235 271.523 L 557.564 226.906 C 557.975 219.032 542.884 218.244 543.569 205.122 C 544.254 191.999 559.345 192.787 559.756 184.913 L 562.085 140.296 L 587.718 117.022 L 626.447 126.737 C 633.281 128.452 636.567 115.352 647.958 118.210 C 659.349 121.067 656.063 134.166 662.897 135.881 L 701.626 145.596 L 709.080 155.761 L 698.258 201.506 C 696.348 209.579 681.265 206.010 678.082 219.465 C 674.899 232.919 689.983 236.487 688.073 244.560 L 677.251 290.305 L 648.635 293.109 C 643.585 293.604 642.637 283.925 634.220 284.750 C 625.804 285.575 626.753 295.254 621.703 295.749 L 593.087 298.553 L 555.235 271.523 Z", "M 712.542 324.032 L 677.251 290.305 L 688.073 244.560 C 689.983 236.487 674.899 232.919 678.082 219.465 C 681.265 206.010 696.348 209.579 698.258 201.506 L 709.080 155.761 L 748.353 161.885 C 755.284 162.966 757.355 149.683 768.906 151.484 C 780.457 153.285 778.385 166.569 785.316 167.650 L 824.589 173.774 L 828.593 208.952 C 829.300 215.160 841.198 213.806 842.376 224.153 C 843.554 234.499 831.655 235.854 832.362 242.062 L 836.366 277.240 L 794.266 293.149 C 786.836 295.957 781.455 281.717 769.073 286.396 C 756.691 291.075 762.072 305.315 754.642 308.123 L 712.542 324.032 Z", "M 836.366 277.240 L 832.362 242.062 C 831.655 235.854 843.554 234.499 842.376 224.153 C 841.198 213.806 829.300 215.160 828.593 208.952 L 824.589 173.774 L 837.480 163.757 L 892.737 165.371 C 902.488 165.655 902.940 150.162 919.192 150.637 C 935.444 151.111 934.992 166.605 944.743 166.889 L 1000.000 168.503 L 1000.000 283.642 L 953.374 288.750 C 945.146 289.652 943.458 274.244 929.744 275.747 C 916.031 277.249 917.719 292.657 909.491 293.558 L 862.865 298.667 L 836.366 277.240 Z", "M 0.000 338.585 L 42.403 322.291 C 49.886 319.415 44.374 305.073 56.846 300.281 C 69.317 295.488 74.828 309.831 82.311 306.955 L 124.714 290.661 L 154.116 306.003 L 148.373 363.908 C 147.359 374.127 131.935 372.597 130.246 389.628 C 128.556 406.659 143.981 408.189 142.967 418.408 L 137.224 476.313 L 90.568 462.687 C 82.334 460.283 86.680 445.404 72.957 441.397 C 59.235 437.389 54.890 452.267 46.656 449.863 L 0.000 436.237 L 0.000 338.585 Z", "M 154.116 306.003 L 195.708 304.320 C 203.047 304.023 202.478 289.956 214.711 289.461 C 226.944 288.966 227.513 303.034 234.852 302.737 L 276.444 301.054 L 291.831 317.595 L 291.264 358.372 C 291.164 365.568 277.372 365.376 277.205 377.369 C 277.039 389.362 290.831 389.554 290.731 396.750 L 290.164 437.527 L 272.743 453.962 L 233.119 467.800 C 226.127 470.242 221.446 456.840 209.792 460.910 C 198.138 464.980 202.818 478.383 195.826 480.825 L 156.202 494.663 L 137.224 476.313 L 142.967 418.408 C 143.981 408.189 128.556 406.659 130.246 389.628 C 131.935 372.597 147.359 374.127 148.373 363.908 L 154.116 306.003 Z", "M 431.482 304.920 L 445.488 347.734 C 447.960 355.289 462.441 350.552 466.561 363.144 C 470.680 375.736 456.199 380.474 458.671 388.029 L 472.677 430.843 L 453.732 450.915 C 450.388 454.457 443.599 448.049 438.027 453.952 C 432.455 459.855 439.244 466.263 435.900 469.805 L 416.955 489.877 L 373.846 472.078 C 366.239 468.937 372.154 454.610 359.475 449.375 C 346.796 444.140 340.880 458.467 333.273 455.326 L 290.164 437.527 L 290.731 396.750 C 290.831 389.554 277.039 389.362 277.205 377.369 C 277.372 365.376 291.164 365.568 291.264 358.372 L 291.831 317.595 L 339.312 313.286 C 347.691 312.525 346.290 297.088 360.255 295.821 C 374.221 294.553 375.622 309.990 384.001 309.230 L 431.482 304.920 Z", "M 431.482 304.920 L 446.745 287.525 L 483.632 282.084 C 490.141 281.124 488.301 268.648 499.150 267.048 C 509.999 265.447 511.839 277.924 518.348 276.964 L 555.235 271.523 L 593.087 298.553 L 582.496 344.586 C 580.627 352.709 565.521 349.234 562.406 362.773 C 559.291 376.312 574.396 379.787 572.527 387.910 L 561.936 433.943 L 531.588 432.889 C 526.232 432.703 526.589 422.438 517.663 422.128 C 508.737 421.818 508.381 432.083 503.025 431.897 L 472.677 430.843 L 458.671 388.029 C 456.199 380.474 470.680 375.736 466.561 363.144 C 462.441 350.552 447.960 355.289 445.488 347.734 L 431.482 304.920 Z", "M 581.333 451.780 L 561.936 433.943 L 572.527 387.910 C 574.396 379.787 559.291 376.312 562.406 362.773 C 565.521 349.234 580.627 352.709 582.496 344.586 L 593.087 298.553 L 621.703 295.749 C 626.753 295.254 625.804 285.575 634.220 284.750 C 642.637 283.925 643.585 293.604 648.635 293.109 L 677.251 290.305 L 712.542 324.032 L 718.086 354.776 C 719.064 360.202 729.463 358.327 731.093 367.369 C 732.724 376.412 722.325 378.287 723.303 383.712 L 728.847 414.457 L 691.052 455.643 L 653.748 454.330 C 647.164 454.098 647.609 441.480 636.637 441.094 C 625.665 440.708 625.221 453.325 618.637 453.093 L 581.333 451.780 Z", "M 851.544 439.269 L 809.827 430.833 C 802.465 429.344 805.319 415.234 793.049 412.753 C 780.779 410.272 777.926 424.382 770.564 422.893 L 728.847 414.457 L 723.303 383.712 C 722.325 378.287 732.724 376.412 731.093 367.369 C 729.463 358.327 719.064 360.202 718.086 354.776 L 712.542 324.032 L 754.642 308.123 C 762.072 305.315 756.691 291.075 769.073 286.396 C 781.455 281.717 786.836 295.957 794.266 293.149 L 836.366 277.240 L 862.865 298.667 L 859.016 346.472 C 858.337 354.908 842.887 353.664 841.755 367.724 C 840.622 381.784 856.072 383.028 855.393 391.464 L 851.544 439.269 Z", "M 862.865 298.667 L 909.491 293.558 C 917.719 292.657 916.031 277.249 929.744 275.747 C 943.458 274.244 945.146 289.652 953.374 288.750 L 1000.000 283.642 L 1000.000 425.297 L 953.210 433.626 C 944.953 435.096 942.236 419.836 928.475 422.285 C 914.713 424.735 917.429 439.995 909.172 441.465 L 862.382 449.794 L 851.544 439.269 L 855.393 391.464 C 856.072 383.028 840.622 381.784 841.755 367.724 C 842.887 353.664 858.337 354.908 859.016 346.472 L 862.865 298.667 Z", "M 147.189 594.762 L 97.145 595.385 C 88.313 595.494 88.121 579.996 73.402 580.179 C 58.683 580.362 58.876 595.861 50.044 595.970 L 0.000 596.593 L 0.000 436.237 L 46.656 449.863 C 54.890 452.267 59.235 437.389 72.957 441.397 C 86.680 445.404 82.334 460.283 90.568 462.687 L 137.224 476.313 L 156.202 494.663 L 153.138 528.697 C 152.597 534.703 141.085 533.666 140.184 543.676 C 139.283 553.686 150.794 554.722 150.253 560.728 L 147.189 594.762 Z", "M 272.743 453.962 L 282.823 509.236 C 284.601 518.990 299.850 516.210 302.815 532.467 C 305.779 548.724 290.531 551.505 292.309 561.259 L 302.389 616.533 L 292.432 628.725 L 247.279 624.928 C 239.311 624.258 240.595 608.986 227.315 607.869 C 214.034 606.752 212.750 622.025 204.782 621.355 L 159.629 617.558 L 147.189 594.762 L 150.253 560.728 C 150.794 554.722 139.283 553.686 140.184 543.676 C 141.085 533.666 152.597 534.703 153.138 528.697 L 156.202 494.663 L 195.826 480.825 C 202.818 478.383 198.138 464.980 209.792 460.910 C 221.446 456.840 226.127 470.242 233.119 467.800 L 272.743 453.962 Z", "M 290.164 437.527 L 333.273 455.326 C 340.880 458.467 346.796 444.140 359.475 449.375 C 372.154 454.610 366.239 468.937 373.846 472.078 L 416.955 489.877 L 420.534 516.374 C 421.165 521.050 430.127 519.839 431.180 527.633 C 432.232 535.426 423.270 536.636 423.901 541.312 L 427.480 567.809 L 384.949 584.375 C 377.444 587.299 371.840 572.913 359.331 577.786 C 346.822 582.658 352.425 597.043 344.920 599.967 L 302.389 616.533 L 292.309 561.259 C 290.531 551.505 305.779 548.724 302.815 532.467 C 299.850 516.210 284.601 518.990 282.823 509.236 L 272.743 453.962 L 290.164 437.527 Z", "M 472.677 430.843 L 503.025 431.897 C 508.381 432.083 508.737 421.818 517.663 422.128 C 526.589 422.438 526.232 432.703 531.588 432.889 L 561.936 433.943 L 581.333 451.780 L 570.810 531.163 C 568.953 545.171 553.588 543.134 550.493 566.482 C 547.398 589.830 562.764 591.867 560.907 605.875 L 550.384 685.258 L 508.597 645.325 C 501.222 638.278 511.931 627.072 499.641 615.327 C 487.350 603.583 476.642 614.789 469.267 607.742 L 427.480 567.809 L 423.901 541.312 C 423.270 536.636 432.232 535.426 431.180 527.633 C 430.127 519.839 421.165 521.050 420.534 516.374 L 416.955 489.877 L 435.900 469.805 C 439.244 466.263 432.455 459.855 438.027 453.952 C 443.599 448.049 450.388 454.457 453.732 450.915 L 472.677 430.843 Z", "M 691.052 455.643 L 708.386 555.724 C 711.444 573.386 726.717 570.741 731.815 600.176 C 736.913 629.612 721.641 632.257 724.699 649.919 L 742.033 750.000 L 582.940 750.000 L 571.871 727.988 C 569.918 724.103 577.363 720.359 574.107 713.885 C 570.852 707.411 563.406 711.155 561.453 707.270 L 550.384 685.258 L 560.907 605.875 C 562.764 591.867 547.398 589.830 550.493 566.482 C 553.588 543.134 568.953 545.171 570.810 531.163 L 581.333 451.780 L 618.637 453.093 C 625.221 453.325 625.665 440.708 636.637 441.094 C 647.609 441.480 647.164 454.098 653.748 454.330 L 691.052 455.643 Z", "M 742.033 750.000 L 724.699 649.919 C 721.641 632.257 736.913 629.612 731.815 600.176 C 726.717 570.741 711.444 573.386 708.386 555.724 L 691.052 455.643 L 728.847 414.457 L 770.564 422.893 C 777.926 424.382 780.779 410.272 793.049 412.753 C 805.319 415.234 802.465 429.344 809.827 430.833 L 851.544 439.269 L 862.382 449.794 L 853.577 551.864 C 852.024 569.876 836.581 568.544 833.991 598.565 C 831.402 628.586 846.844 629.918 845.291 647.930 L 836.486 750.000 L 742.033 750.000 Z", "M 862.382 449.794 L 909.172 441.465 C 917.429 439.995 914.713 424.735 928.475 422.285 C 942.236 419.836 944.953 435.096 953.210 433.626 L 1000.000 425.297 L 1000.000 750.000 L 836.486 750.000 L 845.291 647.930 C 846.844 629.918 831.402 628.586 833.991 598.565 C 836.581 568.544 852.024 569.876 853.577 551.864 L 862.382 449.794 Z", "M 147.189 594.762 L 159.629 617.558 L 149.673 662.588 C 147.917 670.535 132.782 667.189 129.854 680.433 C 126.926 693.677 142.060 697.023 140.304 704.970 L 130.348 750.000 L 0.000 750.000 L 0.000 596.593 L 50.044 595.970 C 58.876 595.861 58.683 580.362 73.402 580.179 C 88.121 579.996 88.313 595.494 97.145 595.385 L 147.189 594.762 Z", "M 130.348 750.000 L 140.304 704.970 C 142.060 697.023 126.926 693.677 129.854 680.433 C 132.782 667.189 147.917 670.535 149.673 662.588 L 159.629 617.558 L 204.782 621.355 C 212.750 622.025 214.034 606.752 227.315 607.869 C 240.595 608.986 239.311 624.258 247.279 624.928 L 292.432 628.725 L 304.439 669.958 C 306.558 677.235 320.505 673.174 324.037 685.301 C 327.568 697.429 313.622 701.490 315.741 708.766 L 327.748 750.000 L 130.348 750.000 Z", "M 550.384 685.258 L 561.453 707.270 C 563.406 711.155 570.852 707.411 574.107 713.885 C 577.363 720.359 569.918 724.103 571.871 727.988 L 582.940 750.000 L 327.748 750.000 L 315.741 708.766 C 313.622 701.490 327.568 697.429 324.037 685.301 C 320.505 673.174 306.558 677.235 304.439 669.958 L 292.432 628.725 L 302.389 616.533 L 344.920 599.967 C 352.425 597.043 346.822 582.658 359.331 577.786 C 371.840 572.913 377.444 587.299 384.949 584.375 L 427.480 567.809 L 469.267 607.742 C 476.642 614.789 487.350 603.583 499.641 615.327 C 511.931 627.072 501.222 638.278 508.597 645.325 L 550.384 685.258 Z"];
+function buildPuzzle(){
+ const svg=document.getElementById('puzzle'),ns='http://www.w3.org/2000/svg';
+ [...svg.querySelectorAll(':scope > g.piece,:scope > g.outline-layer')].forEach(n=>n.remove());
+ const defs=svg.querySelector('defs');defs.querySelectorAll('[data-generated]').forEach(n=>n.remove());
+ const pieces=[];
+ piecePaths.forEach((d,i)=>{
+  const id=i+1;
+  const clip=document.createElementNS(ns,'clipPath');clip.id=`pieceClip${id}`;clip.setAttribute('clipPathUnits','userSpaceOnUse');clip.setAttribute('data-generated','1');
+  const cp=document.createElementNS(ns,'path');cp.setAttribute('d',d);clip.appendChild(cp);defs.appendChild(clip);
+  const g=document.createElementNS(ns,'g');g.setAttribute('class','piece');g.setAttribute('data-piece',id);
+  const image=document.createElementNS(ns,'image');
+  const webpSrc='winter-world.webp',fallbackSrc='winter-world.jpg';
+  image.setAttribute('href',webpSrc);image.setAttributeNS('http://www.w3.org/1999/xlink','xlink:href',webpSrc);
+  image.addEventListener('error',()=>{
+   if(image.getAttribute('href')!==fallbackSrc){image.setAttribute('href',fallbackSrc);image.setAttributeNS('http://www.w3.org/1999/xlink','xlink:href',fallbackSrc);}
+   else{image.classList.add('image-load-failed');console.error('[Winter Library] Не удалось загрузить ни WebP, ни JPEG изображения пазла.');}
+  });
+  image.setAttribute('x','0');image.setAttribute('y','0');image.setAttribute('width','1000');image.setAttribute('height','750');image.setAttribute('preserveAspectRatio','none');image.setAttribute('clip-path',`url(#pieceClip${id})`);image.setAttribute('class','piece-image');g.appendChild(image);
+  const shade=document.createElementNS(ns,'path');shade.setAttribute('d',d);shade.setAttribute('class','shade');g.appendChild(shade);
+  if(state.openedPieceIds.includes(id))g.classList.add('open');
+  svg.appendChild(g);pieces.push({id,d});
+ });
+ const layer=document.createElementNS(ns,'g');layer.setAttribute('class','outline-layer');
+ pieces.forEach(({id,d})=>{
+  const hit=document.createElementNS(ns,'path');hit.setAttribute('d',d);hit.setAttribute('class','piece-hit');hit.setAttribute('data-piece',id);hit.setAttribute('tabindex','0');hit.setAttribute('role','button');hit.setAttribute('aria-label',`Открыть фрагмент ${id}`);
+  if(state.openedPieceIds.includes(id))hit.classList.add('is-open');
+  hit.addEventListener('click',()=>openPiece(id));hit.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openPiece(id)}});
+  layer.appendChild(hit);
+ });
+ svg.appendChild(layer);updateProgress();
+}
+function updateProgress(){
+ const valid=new Set(practices.map(p=>Number(p.id))),seen=new Set();
+ state.openedPieceIds=[...new Set((state.openedPieceIds||[]).map(Number))].filter(id=>{
+  const pid=Number(state.pieceMap[id]);if(id<1||id>31||!valid.has(pid)||seen.has(pid))return false;seen.add(pid);return true;
+ });
+ const n=state.openedPieceIds.length,complete=n===31;state.isFinalUnlocked=complete;save();
+ document.getElementById('showFinalBtn').style.display=complete?'inline-block':'none';
+ document.getElementById('progressText').textContent=`Открыто ${n} из 31 кусочка`;
+ document.getElementById('progressPct').textContent=`${Math.round(n/31*100)}%`;
+ document.getElementById('progressBar').style.width=`${n/31*100}%`;
+ document.getElementById('favCount').textContent=state.favoritePracticeIds.length;
+ document.getElementById('favoritesNav').classList.toggle('active',activeTab==='favorites');
+ document.getElementById('aboutNav').classList.toggle('active',activeTab==='about');
+}
+function showTab(tab){activeTab=tab;['calendar','favorites','about','final'].forEach(t=>document.getElementById(t+'View').classList.toggle('active',t===tab));if(tab==='favorites')renderFavorites();updateProgress();window.scrollTo({top:0,behavior:'smooth'})}
+function openPiece(id){let p=practiceForPiece(id);if(!p)return;if(!state.openedPieceIds.includes(id)){state.openedPieceIds.push(id);save();document.querySelector(`.piece[data-piece="${id}"]`)?.classList.add('open');document.querySelector(`.piece-hit[data-piece="${id}"]`)?.classList.add('is-open');updateProgress();if(state.openedPieceIds.length===31){state.isFinalUnlocked=true;save()}}returnTab=activeTab;showPractice(p)}
+function showPractice(p){activePractice=p;document.getElementById('practiceTitle').textContent=p.title;document.getElementById('practiceKicker').textContent=`Практика ${String(p.id).padStart(2,'0')} · маленькое открытие`;const body=document.getElementById('practiceBody');body.innerHTML='';p.paragraphs.forEach(t=>{let el=document.createElement('p');el.textContent=t;body.appendChild(el)});document.getElementById('practicePhrase').textContent=p.phrase;syncBookmark();document.getElementById('practiceOverlay').classList.add('show');document.getElementById('closePractice').focus()}
+function closePractice(){document.getElementById('practiceOverlay').classList.remove('show');activePractice=null;showTab(returnTab);if(state.openedPieceIds.length===31){setTimeout(()=>showTab('final'),420)}}
+function syncBookmark(){let saved=state.favoritePracticeIds.includes(activePractice?.id);let b=document.getElementById('bookmarkBtn');b.classList.toggle('saved',saved);b.textContent=saved?'★ В избранном':'♧ В избранное'}
+function toggleFavorite(id){let i=state.favoritePracticeIds.indexOf(id);if(i>=0){state.favoritePracticeIds.splice(i,1);notify('Удалено из Избранного')}else{state.favoritePracticeIds.unshift(id);notify('Сохранено в Избранное')}save();updateProgress();if(activePractice)syncBookmark();if(activeTab==='favorites')renderFavorites()}
+function renderFavorites(){let root=document.getElementById('favoritesContent');root.innerHTML='';if(!state.favoritePracticeIds.length){root.innerHTML='<div class="empty"><div class="star">✧</div><h2 style="font:600 32px Hombre">Здесь пока пусто</h2><p>Сохрани понравившуюся практику, нажав на значок закладки в её карточке. Все твои находки будут ждать тебя здесь.</p><button class="goldbtn" id="backToPicture">Вернуться к картине</button></div>';document.getElementById('backToPicture').onclick=()=>showTab('calendar');return}let grid=document.createElement('div');grid.className='favorites-grid';state.favoritePracticeIds.forEach(id=>{let p=practices.find(x=>x.id===id);if(!p)return;let card=document.createElement('article');card.className='favorite-card';let small=document.createElement('div');small.className='small';small.textContent=`Практика ${String(id).padStart(2,'0')}`;let h=document.createElement('h3');h.textContent=p.title;let para=document.createElement('p');para.textContent=p.intro;let actions=document.createElement('div');actions.className='favorite-actions';let open=document.createElement('button');open.className='goldbtn';open.textContent='Открыть практику';open.onclick=()=>{returnTab='favorites';showPractice(p)};let del=document.createElement('button');del.className='quietbtn';del.textContent='Удалить';del.onclick=()=>toggleFavorite(id);actions.append(open,del);card.append(small,h,para,actions);grid.appendChild(card)});root.appendChild(grid)}
+function notify(msg){let t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),2200)}
+function setMusic(on){let a=document.getElementById('backgroundMusic');let btn=document.getElementById('musicToggle');if(on){a.volume=0;a.play().then(()=>{let start=performance.now();function fade(now){let v=Math.min(1,(now-start)/700);a.volume=.28*v;if(v<1&&!a.paused)requestAnimationFrame(fade)}requestAnimationFrame(fade);state.musicEnabled=true;save();btn.innerHTML='♫ <span class="navlabel" id="musicLabel">Музыка вкл.</span>';btn.title='Выключить музыку';btn.setAttribute('aria-label','Выключить музыку')}).catch(()=>{state.musicEnabled=false;save();notify('Браузер не разрешил воспроизведение. Нажми ещё раз.')})}else{let start=a.volume,begin=performance.now();function fadeOut(now){let v=Math.min(1,(now-begin)/450);a.volume=start*(1-v);if(v<1)requestAnimationFrame(fadeOut);else a.pause()}requestAnimationFrame(fadeOut);state.musicEnabled=false;save();btn.innerHTML='♫ <span class="navlabel" id="musicLabel">Музыка</span>';btn.title='Включить музыку';btn.setAttribute('aria-label','Включить музыку')}}
+function initMusic(){state.musicEnabled=false;document.getElementById('musicToggle').innerHTML='♫ <span class="navlabel" id="musicLabel">Музыка</span>';document.getElementById('musicToggle').onclick=()=>setMusic(document.getElementById('backgroundMusic').paused)}
+const resetOverlay=document.getElementById('resetOverlay');
+document.getElementById('resetProgressBtn').onclick=()=>resetOverlay.classList.add('show');
+document.getElementById('cancelResetBtn').onclick=()=>resetOverlay.classList.remove('show');
+document.getElementById('confirmResetBtn').onclick=()=>{
+ resetOverlay.classList.remove('show');
+ state.openedPieceIds=[];state.pieceMap={};state.isFinalUnlocked=false;save();
+ document.getElementById('practiceOverlay').classList.remove('show');activePractice=null;
+ showTab('calendar');buildPuzzle();notify('Прогресс сброшен. Можно начинать заново!');
+};
+resetOverlay.addEventListener('click',e=>{if(e.target===resetOverlay)resetOverlay.classList.remove('show')});
+document.getElementById('homeNav').onclick=()=>showTab('calendar');document.getElementById('closeAbout').onclick=()=>showTab('calendar');document.getElementById('aboutNav').onclick=()=>showTab('about');document.getElementById('favoritesNav').onclick=()=>showTab('favorites');document.getElementById('showFinalBtn').onclick=()=>showTab('final');document.getElementById('closePractice').onclick=closePractice;document.getElementById('doneBtn').onclick=closePractice;document.getElementById('practiceOverlay').addEventListener('click',e=>{if(e.target.id==='practiceOverlay')closePractice()});document.getElementById('bookmarkBtn').onclick=()=>activePractice&&toggleFavorite(activePractice.id);document.getElementById('finalBack').onclick=()=>showTab('calendar');document.getElementById('finalFav').onclick=()=>showTab('favorites');document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.getElementById('practiceOverlay').classList.contains('show'))closePractice()});
+document.querySelectorAll('img[data-fallback-src]').forEach(img=>img.addEventListener('error',()=>{if(img.dataset.fallbackApplied)return;img.dataset.fallbackApplied='1';img.src=img.dataset.fallbackSrc;}));
+window.addEventListener('error',event=>{console.error('[Winter Library] Ошибка выполнения:',event.message,event.filename,event.lineno)});
+window.addEventListener('unhandledrejection',event=>{console.error('[Winter Library] Необработанная ошибка Promise:',event.reason)});
+buildPuzzle();initMusic();if(state.isFinalUnlocked&&state.openedPieceIds.length===31){/* final remains available via completed puzzle */}
+})();
+</script></body></html>
